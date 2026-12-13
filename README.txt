@@ -1,3 +1,4 @@
-Open index.html locally after extraction. For hosting, upload contents of this folder (not the ZIP) to an approved HTTPS static host. GitHub Pages is optional and normally public; review licensing and institutional permissions first. Embed hosted index URL in ExB Evidence page, with an external link fallback. No individual case data, AGOL credentials or native Esri assets included. Existing custom reports and metadata preserved. No AGOL items created by this package.
-
-V2 update: replace matching root files in the existing GitHub repository and retain all relative links. No numerical table cells changed. Shared style.css and new sensitivity, atlas, conclusions and references pages. Original atlas PDF was not supplied in the source ZIP; place GES721_Analytical_Atlas.pdf at root after reviewing permissions. No fixed-distance incremental results supplied. Student ID removed from HTML page footers; repository username and previous Git history are unchanged.
+GES721 Evidence Archive V3
+Upload all files to the existing GitHub Pages repository root. Keep .nojekyll.
+V2 reports and original statistical tables retained. Stage 05C native reports transcribed; local image links and workstation paths removed. Four PDF publication copies have corrected table text contrast and redacted local paths. Source status COMPLETE_WITH_REVIEW retained. Original native files remain in the local project ZIP. No models rerun.
+Add the original GES721_Analytical_Atlas.pdf separately after checking its sharing permissions and private metadata.
